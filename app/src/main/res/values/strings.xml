@@ -1,3 +1,7 @@
 <resources>
-    <string name="app_name">Android P</string>
+    <string name="app_name">Android Animation Demo</string>
+    <string name="initial_greeting">Hello, world!</string>
+    <string name="alternate_greeting">Hey, Android!</string>
+    <string name="replay_animation">Replay entrance</string>
+    <string name="change_greeting">Change greeting</string>
 </resources>
